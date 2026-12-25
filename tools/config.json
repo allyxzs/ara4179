@@ -1,0 +1,33 @@
+{
+ "n": 4179,
+ "name": "Senior Pet Care Guide",
+ "function": "Interactive guide to senior pet care with educational guidance, myths vs facts and FAQs",
+ "palette": "#c4b5fd",
+ "layout": "orbit",
+ "port": 41790,
+ "defaults": [
+  14.0,
+  8.0,
+  2.0,
+  6.0
+ ],
+ "result": [
+  6.0,
+  1.0,
+  14.0,
+  57.14
+ ],
+ "inputs": [
+  "Guide topics",
+  "Topics read",
+  "Topics per week",
+  "Weeks of reading"
+ ],
+ "outputs": [
+  "Topics remaining",
+  "Needed per week",
+  "Projected topics read",
+  "Read so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M60 102 C28 78 18 58 18 40 a22 22 0 0 1 42-8 a22 22 0 0 1 42 8 c0 18-10 38-42 62Z\" fill=\"#c4b5fd\"/></svg>"
+}
