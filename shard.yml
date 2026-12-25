@@ -1,0 +1,10 @@
+name: ara4179
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Senior Pet Care Guide — Interactive guide to senior pet care with educational guidance, myths vs facts and FAQs (ARA 4179, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4179:
+    main: src/main.cr
